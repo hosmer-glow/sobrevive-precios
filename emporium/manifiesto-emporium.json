@@ -1,37 +1,37 @@
 {
   "version": 1,
-  "generado": "2026-12-02T04:35:16.540Z",
-  "fecha": "2026-12-02",
+  "generado": "2026-12-04T07:21:52.971Z",
+  "fecha": "2026-12-04",
   "tasa": {
-    "valor": 930.0032,
-    "fecha": "2026-12-01"
+    "valor": 935.4819,
+    "fecha": "2026-12-04"
   },
   "cadenas": {
     "emporium": {
-      "leidoEn": "2026-12-02T03:53:35.862Z",
-      "productos": 236,
-      "sha256": "6290803a923307aff233a10aaa69035a381e488549074e9acb97892b798ea28b",
-      "bytes": 58641,
+      "leidoEn": "2026-12-04T06:44:49.595Z",
+      "productos": 241,
+      "sha256": "a7304323ca334f7305e06fa93b938548d342964b0c16c5d4e393af2145183a28",
+      "bytes": 60023,
       "atrasado": false
     }
   },
   "busqueda": {
     "emporium": {
-      "leidoEn": "2026-12-02T03:53:35.862Z",
-      "productos": 933,
-      "sha256": "985c601d06ae5776bf1b1bc264118eab2570e70d980c9f9bcb8584c2c6a7b1bf",
-      "bytes": 55069,
-      "gzip": 15177,
+      "leidoEn": "2026-12-04T06:44:49.595Z",
+      "productos": 898,
+      "sha256": "9de9061e9322d23160f2b46f5fe290947236f29910355de2a2f50be18dcb0af2",
+      "bytes": 53064,
+      "gzip": 14700,
       "atrasado": false
     }
   },
   "aseo": {
     "emporium": {
-      "leidoEn": "2026-12-02T03:53:35.862Z",
-      "productos": 386,
-      "sha256": "90637d40a4ad4fcaa0e488c2e8ba6391c1309f729c17b5fe10d7a0af607d0b27",
-      "bytes": 50461,
-      "gzip": 9043,
+      "leidoEn": "2026-12-04T06:44:49.595Z",
+      "productos": 391,
+      "sha256": "6bda008b8570d3d706636dcd38513a1a3a2d6bdf87f687c0c39095c98f5d35c5",
+      "bytes": 51081,
+      "gzip": 9074,
       "atrasado": false
     }
   },
