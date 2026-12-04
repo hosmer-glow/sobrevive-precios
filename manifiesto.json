@@ -1,24 +1,20 @@
 {
   "version": 1,
-  "generado": "2026-12-03T12:56:33.892Z",
-  "fecha": "2026-12-03",
+  "generado": "2026-12-04T19:19:37.867Z",
+  "fecha": "2026-12-04",
   "tasa": {
-    "valor": 934.2954,
-    "fecha": "2026-12-03"
+    "valor": 935.4819,
+    "fecha": "2026-12-04"
   },
   "cadenas": {
     "gama": {
-      "leidoEn": "2026-12-03T12:10:11.798Z",
-      "productos": 298,
-      "sha256": "b5f0d7679eba997a141f0d897bd789f63505c7d9f33432ce69a59455dd1e7659",
-      "bytes": 201566,
+      "leidoEn": "2026-12-04T18:33:40.715Z",
+      "productos": 299,
+      "sha256": "015de2b4dd6ed12a9332fb7bd3f4ceb82938f454dd9305a82b09b596150801a7",
+      "bytes": 202134,
       "atrasado": false,
       "ingredientesAtrasados": {
         "higado-res": {
-          "productos": 1,
-          "leidoEn": "2026-11-29T18:23:54.813Z"
-        },
-        "carapacho": {
           "productos": 1,
           "leidoEn": "2026-11-29T18:23:54.813Z"
         },
@@ -29,19 +25,15 @@
       }
     },
     "rio": {
-      "leidoEn": "2026-12-03T12:10:52.519Z",
-      "productos": 286,
-      "sha256": "79c781af28971b0aa43169eaeeace6941e1489a089ff01b5f325c41640474ccc",
-      "bytes": 93961,
+      "leidoEn": "2026-12-04T18:34:16.630Z",
+      "productos": 298,
+      "sha256": "f43405f7711dc974d87119b739b7f4767dc27aadbbc50ed7bb54e9633fcb3a4c",
+      "bytes": 99261,
       "atrasado": false,
       "ingredientesAtrasados": {
         "mango": {
           "productos": 1,
           "leidoEn": "2026-12-02T07:25:13.801Z"
-        },
-        "pan-perro": {
-          "productos": 1,
-          "leidoEn": "2026-11-30T23:00:43.700Z"
         },
         "pechuga": {
           "productos": 1,
@@ -50,19 +42,15 @@
       }
     },
     "luvebras": {
-      "leidoEn": "2026-12-03T12:11:39.245Z",
+      "leidoEn": "2026-12-04T18:35:01.234Z",
       "productos": 173,
-      "sha256": "7489948c4d200f8f34b6605e935ed75cc4d86eecd2ee0f0c3319f7f2b6a2759c",
-      "bytes": 86187,
+      "sha256": "1c21c8852232984305d385450961809c6a0ec64b28975cc681526878427fde47",
+      "bytes": 86121,
       "atrasado": false,
       "ingredientesAtrasados": {
-        "queso-blanco": {
-          "productos": 1,
-          "leidoEn": "2026-12-02T07:25:58.261Z"
-        },
-        "cilantro": {
-          "productos": 1,
-          "leidoEn": "2026-12-02T07:25:58.261Z"
+        "lentejas": {
+          "productos": 2,
+          "leidoEn": "2026-12-03T12:11:39.245Z"
         },
         "vino": {
           "productos": 1,
@@ -71,18 +59,14 @@
         "fresa": {
           "productos": 1,
           "leidoEn": "2026-11-28T17:53:44.783Z"
-        },
-        "mortadela": {
-          "productos": 1,
-          "leidoEn": "2026-11-27T19:17:17.428Z"
         }
       }
     },
     "paramo": {
-      "leidoEn": "2026-12-03T12:12:26.479Z",
-      "productos": 141,
-      "sha256": "0e08f0a2cd7be0538d4a716cf06cdcd156050dedbe9af9ee7e3cf30a77b49de2",
-      "bytes": 35762,
+      "leidoEn": "2026-12-04T18:35:46.725Z",
+      "productos": 142,
+      "sha256": "dad802fccfc309772d4e437b8f4289b43dc5fcc7ea5e619933b4ca789006fab2",
+      "bytes": 36004,
       "atrasado": false,
       "ingredientesAtrasados": {
         "carne-molida": {
@@ -109,20 +93,20 @@
       "sha256": "e71401d57f7f97cb8b21c6182598d9d23d608fa1f4d61c71bce280cf37e29301",
       "bytes": 20874,
       "atrasado": true,
-      "error": "HTTP 502 en https://www.automercadolaschimeneas.com/robots.txt"
+      "error": "HTTP 502 en https://www.automercadolaschimeneas.com/wp-json/wc/store/v1/products?per_page=100&page=1"
     },
     "fresh-market": {
-      "leidoEn": "2026-12-03T12:18:31.880Z",
-      "productos": 268,
-      "sha256": "65386214dc92ca8e97f10a7d5969f53a99d0057ec786bc83d8c019de6847ceff",
-      "bytes": 92210,
+      "leidoEn": "2026-12-04T18:42:16.395Z",
+      "productos": 269,
+      "sha256": "c6806e3c362ee07605d1c6430851de65c987d88fd98cc841069e4858f23d2761",
+      "bytes": 92895,
       "atrasado": false
     },
     "saas": {
-      "leidoEn": "2026-12-03T12:33:37.361Z",
+      "leidoEn": "2026-12-04T18:57:09.890Z",
       "productos": 122,
-      "sha256": "e131d7a533960f62c5104b5f78cbe9684738398b18546bc70fde7997c1335f13",
-      "bytes": 29803,
+      "sha256": "d24883fcd4f54085bfa8c593adf037c2808a687eb88d2e5a187b102355a3928b",
+      "bytes": 29450,
       "atrasado": false,
       "ingredientesAtrasados": {
         "onoto": {
@@ -136,52 +120,52 @@
       }
     },
     "locatel": {
-      "leidoEn": "2026-12-03T12:47:36.044Z",
+      "leidoEn": "2026-12-04T19:10:23.000Z",
       "productos": 25,
-      "sha256": "ea1a8fa66764074362a6407f268ec60aa337cbfa4501323b4563e4c1d6eec2e3",
-      "bytes": 6183,
+      "sha256": "82eb8ceb828bc4b71c24e66a499816c4afa8e5eed86e1985115d396c2b6c8862",
+      "bytes": 6182,
       "atrasado": false
     },
     "emporium": {
-      "leidoEn": "2026-12-02T03:53:35.862Z",
-      "productos": 236,
-      "sha256": "6290803a923307aff233a10aaa69035a381e488549074e9acb97892b798ea28b",
-      "bytes": 58641,
+      "leidoEn": "2026-12-04T06:44:49.595Z",
+      "productos": 241,
+      "sha256": "a7304323ca334f7305e06fa93b938548d342964b0c16c5d4e393af2145183a28",
+      "bytes": 60023,
       "atrasado": false,
       "origen": "emporium"
     }
   },
   "busqueda": {
     "gama": {
-      "leidoEn": "2026-12-03T12:10:11.798Z",
-      "productos": 2342,
-      "sha256": "abc76ebbdd225d04bec9ffa8cb0843205c59ade4917d7b454a2d03df27725028",
-      "bytes": 151088,
-      "gzip": 41693,
+      "leidoEn": "2026-12-04T18:33:40.715Z",
+      "productos": 2382,
+      "sha256": "b4d565973b9c1a772fa15a6232a8bf0bf1a3027a3304fb99c6173a4dd5443ca7",
+      "bytes": 153555,
+      "gzip": 42293,
       "atrasado": false
     },
     "rio": {
-      "leidoEn": "2026-12-03T12:10:52.519Z",
-      "productos": 2662,
-      "sha256": "8db757fc5b39fd8fcb21b9e185e409ffdec0684df795055e643c14310f1641b8",
-      "bytes": 264341,
-      "gzip": 60699,
+      "leidoEn": "2026-12-04T18:34:16.630Z",
+      "productos": 2744,
+      "sha256": "e501a8c45172d8a1da9a1309c296059918b1bc6225ea606a8e00e6d5dc71d500",
+      "bytes": 272578,
+      "gzip": 62368,
       "atrasado": false
     },
     "luvebras": {
-      "leidoEn": "2026-12-03T12:11:39.245Z",
-      "productos": 847,
-      "sha256": "363f1c5167d96c42a398d10dddc4d36ae1d1951f74718a3b78cea584b7855041",
-      "bytes": 124977,
-      "gzip": 46706,
+      "leidoEn": "2026-12-04T18:35:01.234Z",
+      "productos": 876,
+      "sha256": "eadbd896c2892e086bf342f87eb471a60363315b7e0dff369b9348ee9452d390",
+      "bytes": 129082,
+      "gzip": 48099,
       "atrasado": false
     },
     "paramo": {
-      "leidoEn": "2026-12-03T12:12:26.479Z",
-      "productos": 1081,
-      "sha256": "b5e4638ab448aff5b7b839ebe36b04fd4a6abe39ee745abc325276350dad94f8",
-      "bytes": 85834,
-      "gzip": 21753,
+      "leidoEn": "2026-12-04T18:35:46.725Z",
+      "productos": 1092,
+      "sha256": "4f5ab84f5a79c9789bea537ad9d43dc62dede9e98b3bb793f190729fc3d2b7a8",
+      "bytes": 86698,
+      "gzip": 21901,
       "atrasado": false
     },
     "chimeneas": {
@@ -191,73 +175,73 @@
       "bytes": 29293,
       "gzip": 11200,
       "atrasado": true,
-      "error": "HTTP 502 en https://www.automercadolaschimeneas.com/robots.txt"
+      "error": "HTTP 502 en https://www.automercadolaschimeneas.com/wp-json/wc/store/v1/products?per_page=100&page=1"
     },
     "fresh-market": {
-      "leidoEn": "2026-12-03T12:18:31.880Z",
-      "productos": 2731,
-      "sha256": "0439a84f1b6494f2addbf7c176fa1f8b6f57bab8667fd9a201b57a4d884d0cfc",
-      "bytes": 301883,
-      "gzip": 77559,
+      "leidoEn": "2026-12-04T18:42:16.395Z",
+      "productos": 2734,
+      "sha256": "2d77a7590320fdddd908910279ceefe81bebb9c125ce6fbc55623f2e5047dbb4",
+      "bytes": 302199,
+      "gzip": 77685,
       "atrasado": false
     },
     "saas": {
-      "leidoEn": "2026-12-03T12:33:37.361Z",
-      "productos": 2156,
-      "sha256": "0f366362cd6eb44ec93161fdbe75bbc937445d9fd7c9eaa8f56a53f1bb915c7d",
-      "bytes": 124373,
-      "gzip": 37564,
+      "leidoEn": "2026-12-04T18:57:09.890Z",
+      "productos": 1925,
+      "sha256": "c5b3705bdcac77392bbaa25100f923ec89314273c590e413ab5a6e53fca12cc7",
+      "bytes": 108783,
+      "gzip": 32714,
       "atrasado": false
     },
     "locatel": {
-      "leidoEn": "2026-12-03T12:47:36.044Z",
+      "leidoEn": "2026-12-04T19:10:23.000Z",
       "productos": 2239,
-      "sha256": "70b48d41d771dbb07357cc4e341f698f0f60f11d06089bbde938095573890124",
-      "bytes": 143711,
-      "gzip": 40056,
+      "sha256": "54db1fc77306db9c210fdad10e2f316a45e4902d68b4a0e7f231d022af2648ce",
+      "bytes": 143866,
+      "gzip": 40113,
       "atrasado": false
     },
     "emporium": {
-      "leidoEn": "2026-12-02T03:53:35.862Z",
-      "productos": 933,
-      "sha256": "985c601d06ae5776bf1b1bc264118eab2570e70d980c9f9bcb8584c2c6a7b1bf",
-      "bytes": 55069,
-      "gzip": 15177,
+      "leidoEn": "2026-12-04T06:44:49.595Z",
+      "productos": 898,
+      "sha256": "9de9061e9322d23160f2b46f5fe290947236f29910355de2a2f50be18dcb0af2",
+      "bytes": 53064,
+      "gzip": 14700,
       "atrasado": false,
       "origen": "emporium"
     }
   },
   "aseo": {
     "gama": {
-      "leidoEn": "2026-12-03T12:10:11.798Z",
-      "productos": 130,
-      "sha256": "f4b7346bcf6aa48daa9b0e1dfd06f44f7414d1f66794c587a8f1aa206ccc246f",
-      "bytes": 21128,
-      "gzip": 4847,
+      "leidoEn": "2026-12-04T18:33:40.715Z",
+      "productos": 126,
+      "sha256": "ce4048d02a82d1490a5524730273594b3782eac9de30cbc697365fd058a1033c",
+      "bytes": 20652,
+      "gzip": 4753,
       "atrasado": false
     },
     "rio": {
-      "leidoEn": "2026-12-03T12:10:52.519Z",
+      "leidoEn": "2026-12-04T18:34:16.630Z",
       "productos": 481,
-      "sha256": "df187044538ec11f10d452ea9851d71596c6b995fca30c67db1d01c8f4981863",
-      "bytes": 87988,
-      "gzip": 14275,
+      "sha256": "ce861409c8006a6602ba9a16215bc6cb618dbab8a6678950292fb2cf621ae1c8",
+      "bytes": 90049,
+      "gzip": 14519,
       "atrasado": false
     },
     "luvebras": {
-      "leidoEn": "2026-12-03T12:11:39.245Z",
-      "productos": 172,
-      "sha256": "f9d03e1b0bfd1377b926c667cb63da724d38a0a77f03c4135ba7f020ec60c5b8",
-      "bytes": 42298,
-      "gzip": 11967,
+      "leidoEn": "2026-12-04T18:35:01.234Z",
+      "productos": 171,
+      "sha256": "46ab7d655fabc99c6a29f0281076d9bbef62e7c4107d4024f16e3f3f7a06e648",
+      "bytes": 42092,
+      "gzip": 11907,
       "atrasado": false
     },
     "paramo": {
-      "leidoEn": "2026-12-03T12:12:26.479Z",
-      "productos": 139,
-      "sha256": "d164478eaf065117d60d4d90a8230e060196b56abeb5234f1018f377313ac7c9",
-      "bytes": 23786,
-      "gzip": 5285,
+      "leidoEn": "2026-12-04T18:35:46.725Z",
+      "productos": 140,
+      "sha256": "74e559d1c484d638e19a4c25a7e36b5042d26552a4e39ee58a3184438a6cb808",
+      "bytes": 23881,
+      "gzip": 5290,
       "atrasado": false
     },
     "chimeneas": {
@@ -267,38 +251,38 @@
       "bytes": 13608,
       "gzip": 3485,
       "atrasado": true,
-      "error": "HTTP 502 en https://www.automercadolaschimeneas.com/robots.txt"
+      "error": "HTTP 502 en https://www.automercadolaschimeneas.com/wp-json/wc/store/v1/products?per_page=100&page=1"
     },
     "fresh-market": {
-      "leidoEn": "2026-12-03T12:18:31.880Z",
+      "leidoEn": "2026-12-04T18:42:16.395Z",
       "productos": 623,
-      "sha256": "620f70cecc130fe540cf074d5337d5383a97089a4670be90ec7774dc4c98690f",
+      "sha256": "5d87f6d30bdfd6a37a8cceac773d5c7b2a5a6b0e087dd3fea7e4109f732b7157",
       "bytes": 117619,
       "gzip": 22004,
       "atrasado": false
     },
     "saas": {
-      "leidoEn": "2026-12-03T12:33:37.361Z",
-      "productos": 603,
-      "sha256": "1e9fb3f165fb23cfce65f651a09babb77cc9dde09d59071486dbd189476e7376",
-      "bytes": 73071,
-      "gzip": 13514,
+      "leidoEn": "2026-12-04T18:57:09.890Z",
+      "productos": 614,
+      "sha256": "32517010d9e9747434d37732d38828ff754a093ab1e88f525e639cfd55ce2380",
+      "bytes": 74687,
+      "gzip": 13787,
       "atrasado": false
     },
     "locatel": {
-      "leidoEn": "2026-12-03T12:47:36.044Z",
+      "leidoEn": "2026-12-04T19:10:23.000Z",
       "productos": 446,
-      "sha256": "179d8d12df5c96f1c6423edc93f3424ad3648c7f6c98a5f1212600a9c9f774ae",
-      "bytes": 58601,
+      "sha256": "e85cdf6357c5089ac49e23e0db887249864c973a0a37973656aa18c59d7cb434",
+      "bytes": 58572,
       "gzip": 11287,
       "atrasado": false
     },
     "emporium": {
-      "leidoEn": "2026-12-02T03:53:35.862Z",
-      "productos": 386,
-      "sha256": "90637d40a4ad4fcaa0e488c2e8ba6391c1309f729c17b5fe10d7a0af607d0b27",
-      "bytes": 50461,
-      "gzip": 9043,
+      "leidoEn": "2026-12-04T06:44:49.595Z",
+      "productos": 391,
+      "sha256": "6bda008b8570d3d706636dcd38513a1a3a2d6bdf87f687c0c39095c98f5d35c5",
+      "bytes": 51081,
+      "gzip": 9074,
       "atrasado": false,
       "origen": "emporium"
     }
