@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "generado": "2026-12-17T16:54:21.628Z",
-  "fecha": "2026-12-17",
+  "generado": "2026-12-18T16:33:20.076Z",
+  "fecha": "2026-12-18",
   "tasa": {
-    "valor": 939.9151,
-    "fecha": "2026-12-17"
+    "valor": 940.7704,
+    "fecha": "2026-12-18"
   },
   "cadenas": {
     "gama": {
-      "leidoEn": "2026-12-17T16:09:50.496Z",
-      "productos": 300,
-      "sha256": "971865e19e482e0ca258ba66e9db4c3aa25faa713f8a755c44a3438a577bcb51",
-      "bytes": 203794,
+      "leidoEn": "2026-12-18T15:59:35.569Z",
+      "productos": 304,
+      "sha256": "a589d4117a6b282f77fa3beb57f20ccffcb2da312d5deb24d385c146e73ede87",
+      "bytes": 206534,
       "atrasado": false,
       "ingredientesAtrasados": {
+        "pabilo": {
+          "productos": 1,
+          "leidoEn": "2026-12-17T16:09:50.496Z"
+        },
         "higado-res": {
           "productos": 1,
           "leidoEn": "2026-12-15T07:11:49.128Z"
-        },
-        "alas-pollo": {
-          "productos": 1,
-          "leidoEn": "2026-12-14T01:28:19.422Z"
         },
         "higado-pollo": {
           "productos": 1,
@@ -29,17 +29,17 @@
       }
     },
     "rio": {
-      "leidoEn": "2026-12-17T16:10:29.697Z",
-      "productos": 287,
-      "sha256": "9662dc5fa1dc7e83464a569b4aa5dead291c5284dce94afb1cf960b240c4d6d8",
-      "bytes": 95825,
+      "leidoEn": "2026-12-18T16:00:16.286Z",
+      "productos": 289,
+      "sha256": "043547dfa00e7faf549847825201796a6c9b0fec1898504a08c13831aa149f1a",
+      "bytes": 97211,
       "atrasado": false,
       "ingredientesAtrasados": {
-        "pan-perro": {
+        "gallina": {
           "productos": 1,
-          "leidoEn": "2026-12-16T19:44:19.483Z"
+          "leidoEn": "2026-12-17T16:10:29.697Z"
         },
-        "mango": {
+        "pan-perro": {
           "productos": 1,
           "leidoEn": "2026-12-16T19:44:19.483Z"
         },
@@ -54,19 +54,19 @@
       }
     },
     "luvebras": {
-      "leidoEn": "2026-12-17T16:11:13.396Z",
-      "productos": 174,
-      "sha256": "d858d6513b5414789f56921388a1d5a98413a09970e77c7ba542df1f304ec0d6",
-      "bytes": 86572,
+      "leidoEn": "2026-12-18T16:01:04.423Z",
+      "productos": 175,
+      "sha256": "33985380039a07adbca9c5ddcf6f6839d9c0225ea70c9bbf7171dbd56b3086a5",
+      "bytes": 87085,
       "atrasado": false,
       "ingredientesAtrasados": {
+        "pechuga": {
+          "productos": 1,
+          "leidoEn": "2026-12-17T16:11:13.396Z"
+        },
         "melon": {
           "productos": 1,
           "leidoEn": "2026-12-16T19:45:03.908Z"
-        },
-        "pabilo": {
-          "productos": 1,
-          "leidoEn": "2026-12-16T04:37:38.411Z"
         },
         "auyama": {
           "productos": 1,
@@ -75,10 +75,10 @@
       }
     },
     "paramo": {
-      "leidoEn": "2026-12-17T16:12:00.613Z",
-      "productos": 131,
-      "sha256": "9e3c17c66c66e80091496ea4e50a520d8dec8c703fd29632ebcf3be7470a8193",
-      "bytes": 33113,
+      "leidoEn": "2026-12-18T16:01:59.879Z",
+      "productos": 134,
+      "sha256": "372767fe68c88f57f6464326eee41b8cd37eabf9e84b366aa72f3bf8a675e8fd",
+      "bytes": 33915,
       "atrasado": false,
       "ingredientesAtrasados": {
         "higado-res": {
@@ -97,16 +97,17 @@
     },
     "fresh-market": {
       "leidoEn": "2026-12-17T16:18:07.289Z",
-      "productos": 270,
-      "sha256": "9ae4a6817b8afeb846583f2d9754ac0e322d87ddfcd4f09a52e047977d85c7ac",
-      "bytes": 93145,
-      "atrasado": false
+      "productos": 280,
+      "sha256": "beb758315b0571d82ab0953dc3a20577b9d998ce3c9dd192b3b4c032a70fb4cc",
+      "bytes": 97174,
+      "atrasado": true,
+      "error": "fetch failed"
     },
     "saas": {
-      "leidoEn": "2026-12-17T16:32:28.845Z",
+      "leidoEn": "2026-12-18T16:11:24.744Z",
       "productos": 122,
-      "sha256": "bcd5bdea1fcbb8ff15e63685ff44c726d9e49c7b312ccc4d446cfbaf9daa4673",
-      "bytes": 29580,
+      "sha256": "ce4401acf2a8e510ea40550672a37402493d47d73dcbfac6e25091b0b5ccdd7d",
+      "bytes": 29583,
       "atrasado": false,
       "ingredientesAtrasados": {
         "garbanzos": {
@@ -116,10 +117,10 @@
       }
     },
     "locatel": {
-      "leidoEn": "2026-12-17T16:44:56.845Z",
+      "leidoEn": "2026-12-18T16:24:31.418Z",
       "productos": 27,
-      "sha256": "9b01dcd9432f58259770ebf76bca3c8d231eb71d380e9a0af2768b78665b12c3",
-      "bytes": 6727,
+      "sha256": "bde5b0ea198926b62cfdceece1645a8b41f1b6236de23d1cb71734fe55750461",
+      "bytes": 6725,
       "atrasado": false
     },
     "emporium": {
@@ -133,35 +134,35 @@
   },
   "busqueda": {
     "gama": {
-      "leidoEn": "2026-12-17T16:09:50.496Z",
-      "productos": 2377,
-      "sha256": "7c93f0ca8ca25fe4936325c4e73f6e94444bfeb64cd79eb78348db557144767b",
-      "bytes": 153429,
-      "gzip": 42177,
+      "leidoEn": "2026-12-18T15:59:35.569Z",
+      "productos": 2407,
+      "sha256": "fcb71680833b62664a698179a501a369daf42246b194fb32c6079b59148c7fca",
+      "bytes": 155476,
+      "gzip": 42679,
       "atrasado": false
     },
     "rio": {
-      "leidoEn": "2026-12-17T16:10:29.697Z",
-      "productos": 2605,
-      "sha256": "c466f0ecb7306f9d59a880cb14758d9f75f0dc59ced3dbaae39f68883f228f26",
-      "bytes": 259487,
-      "gzip": 59856,
+      "leidoEn": "2026-12-18T16:00:16.286Z",
+      "productos": 2730,
+      "sha256": "841c3b87b27c6223146df3e52be291f1d24f28ee2bdc5ab0fdfe5e84697d0a3f",
+      "bytes": 271639,
+      "gzip": 62464,
       "atrasado": false
     },
     "luvebras": {
-      "leidoEn": "2026-12-17T16:11:13.396Z",
-      "productos": 940,
-      "sha256": "2e6080db76b16b9996d217a67e5fd527e9a5b9ded45032f26e6b51ec61c61b54",
-      "bytes": 138303,
-      "gzip": 51383,
+      "leidoEn": "2026-12-18T16:01:04.423Z",
+      "productos": 944,
+      "sha256": "35fb4e5aaf6a1a405db867d8136b644c34f00a5bd22d58e642c8fd68f04ebcb9",
+      "bytes": 138941,
+      "gzip": 51574,
       "atrasado": false
     },
     "paramo": {
-      "leidoEn": "2026-12-17T16:12:00.613Z",
-      "productos": 1057,
-      "sha256": "e5f2d2042708ac349bb01c0467c28fa23d11431054258300d6ce78ab7425d4a3",
-      "bytes": 84123,
-      "gzip": 21259,
+      "leidoEn": "2026-12-18T16:01:59.879Z",
+      "productos": 1066,
+      "sha256": "8929992f3bd37042db521e69a5c0b0049231c76d1806878fadee5fb0bfd93b1b",
+      "bytes": 84845,
+      "gzip": 21441,
       "atrasado": false
     },
     "chimeneas": {
@@ -179,22 +180,23 @@
       "sha256": "a1fd26618e2e3b3641e79f2cf28312ebbe75084f254f4f217a0be2fe70c56987",
       "bytes": 301544,
       "gzip": 77514,
-      "atrasado": false
+      "atrasado": true,
+      "error": "fetch failed"
     },
     "saas": {
-      "leidoEn": "2026-12-17T16:32:28.845Z",
-      "productos": 1934,
-      "sha256": "91b4028fc107d8d7eae7b825149488ff7f9c9e2dc8ed531c4bb3d619744f3d3b",
-      "bytes": 109256,
-      "gzip": 32881,
+      "leidoEn": "2026-12-18T16:11:24.744Z",
+      "productos": 1929,
+      "sha256": "4be94bfba5a33d567e741bd8c3bde57a52e322074205e2dabe37a80dd817dcd1",
+      "bytes": 109034,
+      "gzip": 32786,
       "atrasado": false
     },
     "locatel": {
-      "leidoEn": "2026-12-17T16:44:56.845Z",
-      "productos": 2238,
-      "sha256": "3cbf55f2b18da2d409d7f4e0bb3b191d9f7cc4f2d0a0062557d8967714162de3",
-      "bytes": 143601,
-      "gzip": 40275,
+      "leidoEn": "2026-12-18T16:24:31.418Z",
+      "productos": 2236,
+      "sha256": "9455230a9a238a59a716f9173223b8a689b8ce6f747a39b4e5141362085edbb8",
+      "bytes": 143487,
+      "gzip": 40299,
       "atrasado": false
     },
     "emporium": {
@@ -209,35 +211,35 @@
   },
   "aseo": {
     "gama": {
-      "leidoEn": "2026-12-17T16:09:50.496Z",
+      "leidoEn": "2026-12-18T15:59:35.569Z",
       "productos": 186,
-      "sha256": "fe6de3bc96a1172559f87c524ab2435f5ce76cb9453906cc56e82acb0e4e789a",
-      "bytes": 28256,
-      "gzip": 6156,
+      "sha256": "1ff45b4e11be2e4390f597b577234421e80bf65f5e9b11d3502a63aac0050665",
+      "bytes": 28257,
+      "gzip": 6137,
       "atrasado": false
     },
     "rio": {
-      "leidoEn": "2026-12-17T16:10:29.697Z",
-      "productos": 500,
-      "sha256": "a5b5aa5c5471e76c57d595bb657d98a3bcceeb185789f157072378f982dff2a9",
-      "bytes": 94745,
-      "gzip": 15153,
+      "leidoEn": "2026-12-18T16:00:16.286Z",
+      "productos": 510,
+      "sha256": "48dafcf31d500c1b271f28ab487222df2c6308a3d973ad235b442c462c2b5ed4",
+      "bytes": 96548,
+      "gzip": 15306,
       "atrasado": false
     },
     "luvebras": {
-      "leidoEn": "2026-12-17T16:11:13.396Z",
-      "productos": 160,
-      "sha256": "12e93f76cdfad6235fba255427e0dfb1c8d2f530a65f96c65386097695925deb",
-      "bytes": 39753,
-      "gzip": 11346,
+      "leidoEn": "2026-12-18T16:01:04.423Z",
+      "productos": 158,
+      "sha256": "b3d03c6dd9960b9bbcf7600ca2a11e5da425e68de66370e9b1057d4b5bf07dc0",
+      "bytes": 39330,
+      "gzip": 11242,
       "atrasado": false
     },
     "paramo": {
-      "leidoEn": "2026-12-17T16:12:00.613Z",
+      "leidoEn": "2026-12-18T16:01:59.879Z",
       "productos": 178,
-      "sha256": "f60a39c2e76fa45a2f3b95bd2035af2eb281cd59f90dfebf03a1e0db4d4f207b",
+      "sha256": "e4db8d95323d8d7c78133803cf3b8c20df3348615bae27a5df61cbcc4dd30161",
       "bytes": 29079,
-      "gzip": 6030,
+      "gzip": 6029,
       "atrasado": false
     },
     "chimeneas": {
@@ -255,22 +257,23 @@
       "sha256": "fc642a4fe5f1b301122ccf07996cea186a36dd2e8717114aed0a044ca64aa582",
       "bytes": 117619,
       "gzip": 22002,
-      "atrasado": false
+      "atrasado": true,
+      "error": "fetch failed"
     },
     "saas": {
-      "leidoEn": "2026-12-17T16:32:28.845Z",
-      "productos": 616,
-      "sha256": "ea18ba627dcc18638adbd1263e061ad90a8f9a9a6328dce075bf166c2f0c40f1",
-      "bytes": 75758,
-      "gzip": 13982,
+      "leidoEn": "2026-12-18T16:11:24.744Z",
+      "productos": 620,
+      "sha256": "72f003a046382c8683c75bcb062c8acebd9371a801754627e823038f66b84d9d",
+      "bytes": 76200,
+      "gzip": 14023,
       "atrasado": false
     },
     "locatel": {
-      "leidoEn": "2026-12-17T16:44:56.845Z",
+      "leidoEn": "2026-12-18T16:24:31.418Z",
       "productos": 433,
-      "sha256": "cbf287c2b4adb0f3ea8bdf225b294e8ca852706e1584705cb9aa47739450dfbe",
-      "bytes": 57613,
-      "gzip": 11124,
+      "sha256": "f6dac9694d5c9f33a1bae618dd63b2632016eec39f32204107840d66cdecf5e4",
+      "bytes": 57579,
+      "gzip": 11107,
       "atrasado": false
     },
     "emporium": {
