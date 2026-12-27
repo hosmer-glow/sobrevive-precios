@@ -1,47 +1,37 @@
 {
   "version": 1,
-  "generado": "2026-12-25T15:12:34.321Z",
-  "fecha": "2026-12-25",
+  "generado": "2026-12-27T14:51:59.047Z",
+  "fecha": "2026-12-27",
   "tasa": {
     "valor": 948.9664,
     "fecha": "2026-12-23"
   },
   "cadenas": {
     "emporium": {
-      "leidoEn": "2026-12-25T14:28:45.482Z",
-      "productos": 241,
-      "sha256": "8409f07cf6ecb18480da12870b6c636293f0b44c81949e64a7758edfab80cf9b",
-      "bytes": 60154,
-      "atrasado": false,
-      "ingredientesAtrasados": {
-        "queso-blanco": {
-          "productos": 1,
-          "leidoEn": "2026-12-23T14:36:41.824Z"
-        },
-        "gallina": {
-          "productos": 1,
-          "leidoEn": "2026-12-23T14:36:41.824Z"
-        }
-      }
+      "leidoEn": "2026-12-27T14:10:13.924Z",
+      "productos": 240,
+      "sha256": "6597c23646698965fd40ebe42ae680c6735a3dcb165431de899961e947424bad",
+      "bytes": 59922,
+      "atrasado": false
     }
   },
   "busqueda": {
     "emporium": {
-      "leidoEn": "2026-12-25T14:28:45.482Z",
-      "productos": 903,
-      "sha256": "99d19beb7cb88ab522ec081a2e499b6f1da9db347f4b5bcbe7777fb73ae402ec",
-      "bytes": 53270,
-      "gzip": 14746,
+      "leidoEn": "2026-12-27T14:10:13.924Z",
+      "productos": 810,
+      "sha256": "2ccb838ad7c0f1b57381247dcf2d4c80a4a12ea26dbd7c93a340d3d0d4169be6",
+      "bytes": 48026,
+      "gzip": 13416,
       "atrasado": false
     }
   },
   "aseo": {
     "emporium": {
-      "leidoEn": "2026-12-25T14:28:45.482Z",
-      "productos": 390,
-      "sha256": "8f5f5ba97d79b0085f3524a082b39e20c7d0f67ce015a26b0c5ac3ae5a676ebe",
-      "bytes": 50949,
-      "gzip": 9051,
+      "leidoEn": "2026-12-27T14:10:13.924Z",
+      "productos": 386,
+      "sha256": "85f40e1dd0fb27df4b1012d7ed24070974ae092a91f66f00b214a9c08e69da55",
+      "bytes": 50453,
+      "gzip": 8994,
       "atrasado": false
     }
   },
